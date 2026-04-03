@@ -1,0 +1,5 @@
+opencv-python
+ultralytics
+face-recognition
+deep-sort-realtime
+scikit-learn
